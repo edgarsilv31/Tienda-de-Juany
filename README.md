@@ -34,4 +34,4 @@ para ver las tablas `productos` y `ventas` y cómo cambian tras cada venta.
 
 ## Autores
 
-- [Tu nombre] — alumno de Fundamentos de Bases de Datos
+Amado Egdar Silva Martínez
