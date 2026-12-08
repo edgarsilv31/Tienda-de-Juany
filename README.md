@@ -34,4 +34,4 @@ para ver las tablas `productos` y `ventas` y cómo cambian tras cada venta.
 
 ## Autores
 
-Amado Egdar Silva Martínez
+Amado Edgar Silva Martínez
